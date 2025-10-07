@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "weather",
+  "version": "${version}",
+  "name": "Weather Notifier",
+  "description": "Get notified when the weather changes in Minecraft",
+  "authors": [
+    "jakub"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.jakub.client.WeatherClient"
+    ],
+    "main": [
+      "dev.jakub.Weather"
+    ]
+  },
+  "mixins": [
+    "weather.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}"
+  }
+}
